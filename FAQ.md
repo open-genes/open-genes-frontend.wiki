@@ -27,7 +27,7 @@ Gene selection criteria:
 1. Modulation of gene activity enhances age-related deterioration
 1. Change in gene expression in senescent cell culture
 
-# What does the Open Genes team do?
+## What does the Open Genes team do?
 The Open Genes team is developing a database of human genes associated with aging and longevity and a web application for in-depth study of the available data on the genetics and evolution of aging.
 
 ## Why are we developing Open Genes?
