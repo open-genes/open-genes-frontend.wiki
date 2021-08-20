@@ -2,6 +2,11 @@
 
 # Tasks
 
+## Biologists
+You will: <br>
+Perform independent search in Google Scholar and PubMed for studies of the association of each gene with aging/longevity, entering data from articles into forms for each study and experiment. There are predefined criteria for finding studies, and there is also a list of data that you need to find in them.
+[Requirements](/)
+
 ## Translators
 Help us translating documentation into Russian, English and Chinese and keeping it up to date.
 
@@ -28,9 +33,5 @@ PHP 7.2, Yii2, Composer, Xdebug, MySQL, nginx, Bash, Docker <br>
 Python 3, FastAPI, MySQL, nginx, Docker <br>
 [Requirements](/)
 
-## Biologists
-You will: <br>
-Perform independent search in Google Scholar and PubMed for studies of the association of each gene with aging/longevity, entering data from articles into forms for each study and experiment. There are predefined criteria for finding studies, and there is also a list of data that you need to find in them.
-[Requirements](/)
 
 
