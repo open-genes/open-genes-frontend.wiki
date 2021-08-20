@@ -19,15 +19,17 @@ JavaScript, TypeScript, Angular 9, RxJs, Angular Material, HTML5, CSS3, SCSS <br
 
 ### Back-end stack
 #### PHP
+##### Project: [Headless CMS](https://github.com/open-genes/open-genes-cms)
 PHP 7.2, Yii2, Composer, Xdebug, MySQL, nginx, Bash, Docker <br>
 [Requirements](/)
 
 #### Python
+##### Project: [API](https://github.com/open-genes/open-genes-backend)
 Python 3, FastAPI, MySQL, nginx, Docker <br>
 [Requirements](/)
 
 ## Biologists
-You will:
+You will: <br>
 Perform independent search in Google Scholar and PubMed for studies of the association of each gene with aging/longevity, entering data from articles into forms for each study and experiment. There are predefined criteria for finding studies, and there is also a list of data that you need to find in them.
 [Requirements](/)
 
