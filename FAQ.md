@@ -12,4 +12,17 @@ The Open Genes database is a curated secondary biological database. "Secondary" 
 One part of the data is being added by parsing databases such as UniProt, GeneAge, EntrezGene, Ensembl, Human Protein Atlas, Gene Ontology and eDGAR. Another part is collected by our biologists by hand. Biologists analyze publications and collect information about the evolution of a gene, its functions, and methods for determining the association of a gene with aging and longevity. The collected data is verified.
 
 # By what criteria do we select genes?
-We add a gene to the database if studies have been conducted that have shown the effect of that gene on lifespan in humans or model organisms. We have identified 9 types of studies on this topic, directly or indirectly confirming the association of the gene with life expectancy and aging. If at least one of these studies has been done on a gene, it will appear in our database.
+We add a gene to the database if studies have been conducted that have shown the effect of that gene on lifespan in humans or model organisms. We have identified 18 types of studies on this topic, directly or indirectly confirming the association of the gene with life expectancy and aging. If at least one of these studies has been done on a gene, it will appear in our database.
+
+Gene selection criteria:
+1. Gene activity modulation increases mammalian lifespan
+1. Age-related changes in gene expression/protein activity in mammals
+1. Age-related changes in gene expression/protein activity in humans
+1. Gene regulates aging-related genes
+1. Age-related changes in gene expression / protein activity in non-mammals
+1. Modulation of gene activity protects against age-related impairment
+1. Other evidence
+1. Gene activity modulation decreases mammalian lifespan
+1. Gene activity modulation decreases non-mammalian lifespan
+1. Modulation of gene activity enhances age-related deterioration
+1. Change in gene expression in senescent cell culture
