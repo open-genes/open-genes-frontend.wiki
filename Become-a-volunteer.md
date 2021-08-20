@@ -4,7 +4,7 @@
 
 ## Biologists
 You will: <br>
-Perform independent search in Google Scholar and PubMed for studies of the association of each gene with aging/longevity, entering data from articles into forms for each study and experiment. There are predefined criteria for finding studies, and there is also a list of data that you need to find in them.
+Perform independent search in Google Scholar and PubMed for studies of the association of each gene with aging/longevity, entering data from articles into forms for each study and experiment. There are predefined criteria for finding studies, and there is also a list of data that you need to find in them. <br>
 [Requirements](/)
 
 ## Translators
