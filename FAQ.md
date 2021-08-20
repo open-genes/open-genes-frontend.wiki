@@ -29,3 +29,32 @@ Gene selection criteria:
 
 # What does the Open Genes team do?
 The Open Genes team is developing a database of human genes associated with aging and longevity and a web application for in-depth study of the available data on the genetics and evolution of aging.
+
+## Why are we developing Open Genes?
+We believe that a comprehensive approach is needed to study the genetics of aging. We want to get the complete picture from the scattered data on aging-related genes.
+
+To do this, we need a whole range of software solutions for storing, collecting, adding, curating, and analyzing data. Therefore, we are developing a database of human genes associated with aging. There are many much larger biological databases of genes and proteins. But there are not many specialized databases of genes associated with aging.
+
+## What are we missing in the existing gene databases?
+Existing gene databases do not meet our requirements, including:
+
+* The up-to-date data on human genes associated with aging. 
+* Data on allelic variants of genes associated with longevity in humans. 
+* Structured data on changes in the functioning of genes that prolong life in mammals. 
+* Information on age-related average population changes in gene expression in human and animal tissues. 
+* Data on the evolutionary history of a gene. 
+* The ability to group and compare genes according to different criteria and their combinations. Convenient work with data — both in a web application and API.
+
+## What is our primary goal?
+Our primary goal is to help researchers study the genetics of aging and related biological processes. We give biologists an opportunity to develop hypothesizes using proven data and provide the tools they need.
+
+In addition, we want to popularize research on aging and a lifespan extension idea, so we make the product not only for specialists but also for a wide range of users.
+
+To do this, we collect and systematize all available data on genes associated with aging, as well as studies confirming the involvement of a gene in aging, and provide convenient tools for analyzing this data.
+
+## What is the possible usage of Open Genes?
+* Search and download the dataset on human genes associated with aging. 
+* Use as a source in scientific publications. 
+* Development of machine learning models based on gene data.
+* Development of genetic and diagnostic panels based on the presented data. 
+* Search for new targeted biochemical ways of life extension and prediction of the effectiveness of aging therapies.
